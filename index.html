@@ -443,18 +443,6 @@ function updateProgress(){
 addEventListener('scroll',updateProgress,{passive:true});
 updateProgress();
 
-const heroBg=document.querySelector('.hero-bg');
-let ticking=false;
-addEventListener('scroll',()=>{
-  if(!ticking){
-    requestAnimationFrame(()=>{
-      const y=Math.min(scrollY,700);
-      heroBg.style.backgroundPosition=`center calc(58% + ${y*.12}px)`;
-      ticking=false;
-    });
-    ticking=true;
-  }
-},{passive:true});
 </script>
 </body>
 </html>
